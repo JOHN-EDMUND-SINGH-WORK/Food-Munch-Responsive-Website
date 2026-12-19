@@ -2,46 +2,45 @@
 
 ### A Responsive Food Website
 
-A clean and visually appealing food website built using **HTML, CSS and Bootstrap 4**. Designed to deliver a smooth browsing experience with responsive layouts and beautifully organized sections.
+A beautifully designed food website developed using HTML, CSS and Bootstrap 4, focusing on responsive layouts and a smooth user experience across different devices.
 
 ---
 
 ### ✨ Features
 
 - Responsive navigation bar
-- Attractive landing page with background imagery
-- Why Choose Us section
-- Explore Menu with food categories
+- Attractive hero banner
+- Interactive-looking food menu layout
 - Healthy food highlights
 - Delivery and payment information
 - Customer appreciation section
-- Social media integration and footer
+- Social media integration
 
 ---
 
-### 🛠️ Technologies & Tools
+### 🛠️ Technologies Used
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,vscode,git,github](https://skillicons.dev/icons?i=html,css,bootstrap,vscode,git,github)" /> \</p>
+\<p align="left">   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5" />   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3" />   \<img src="[https://img.shields.io/badge/Bootstrap_4-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap_4-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)" alt="Bootstrap 4" /> \</p>
 
 ---
 
 ### 📚 What I Learned
 
-- Building structured webpages using HTML5.
-- Styling and designing layouts using CSS3.
-- Understanding Bootstrap's grid system and responsive utilities.
-- Creating responsive navigation bars and reusable UI components.
-- Working with typography, images, spacing and alignment.
-- Designing websites that adapt to different screen sizes.
+- Structuring webpages with HTML5.
+- Styling webpages using CSS3.
+- Implementing responsive layouts with Bootstrap's grid system.
+- Working with Bootstrap navigation components.
+- Using background images, typography and spacing.
+- Building layouts that adapt to different screen sizes.
 
 ---
 
-### 💡 About This Project
+### 🎯 Project Goal
 
-This project is part of my journey into frontend web development, where I explored the fundamentals of responsive website building and learned how HTML, CSS and Bootstrap work together to create engaging web experiences.
+To strengthen my frontend development fundamentals by transforming individual HTML, CSS and Bootstrap concepts into a complete responsive website.
 
 ---
 
 \<p align="center">
-&#x20; \<b>✨ Learning • Building • Growing ✨\</b>
+&#x20; \<b>✦ Learn. Create. Improve. Repeat. ✦\</b>
 \</p>
